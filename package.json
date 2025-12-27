@@ -1,0 +1,23 @@
+{
+  "name": "tradera-js",
+  "version": "1.0.0",
+  "description": "A JavaScript API wrapper for Tradera",
+  "keywords": [
+    "Tradera"
+  ],
+  "homepage": "https://github.com/iTristanM/tradera-js",
+  "bugs": {
+    "url": "https://github.com/iTristanM/tradera-js/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iTristanM/tradera-js.git"
+  },
+  "license": "MIT",
+  "author": "iTristanM",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
